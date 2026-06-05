@@ -1,0 +1,18 @@
+this project cleans an linear regression and deploys it online using an online API (replit).
+the app.py is the main flask.py
+
+Deployed on replit.
+
+Checked on curl using the CMD command:
+
+
+(.env) D:\GithubRepos\CloudDeployment>curl -X POST https://d3d06d65-09b2-463e-aa12-c3017204dee3-00-3670fhvys3x4g.pike.replit.dev/predict -H "Content-Type: application/json" -d "{\"hours\": 7}" {"predicted_score":67.75}
+
+then , the project was published at:
+
+https://ml-api--afaqahmad240.replit.app/
+
+
+you can it using curl:
+
+curl -X POST https://ml-api--afaqahmad240.replit.app/predict -H "Content-Type: application/json" -d "{\"hours\": 7}"
